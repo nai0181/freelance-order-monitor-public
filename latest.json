@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T22:57:23.242648+00:00",
+  "generated_at": "2026-12-18T06:57:27.653923+00:00",
   "counts": {
     "checked_unique": 0,
     "new_unique": 0,
@@ -14,7 +14,7 @@
   },
   "status": {
     "schema_version": 1,
-    "last_attempt_at": "2026-12-17T22:57:23.242648+00:00",
+    "last_attempt_at": "2026-12-18T06:57:27.653923+00:00",
     "last_successful_scan_at": null,
     "last_partial_success_at": null,
     "outcome": "FAILED",
